@@ -1,0 +1,48 @@
+========================================
+COMANDOS PARA SUBIR A GITHUB
+========================================
+
+Ejecuta estos comandos en PowerShell, uno por uno:
+
+1. Navegar al proyecto:
+   cd "E:\Ing Sistemas\Univalle\Semestre 6\Interfacez de Usuario\technova-laravel-final\technova-laravel"
+
+2. Inicializar Git (si no está inicializado):
+   git init
+
+3. Agregar todos los archivos:
+   git add .
+
+4. Hacer el primer commit:
+   git commit -m "Initial commit: TECHNOVA Laravel e-commerce project"
+
+5. Cambiar a branch main:
+   git branch -M main
+
+6. Conectar con tu repositorio de GitHub:
+   git remote add origin https://github.com/Bagration15/technova-laravel.git
+
+7. Subir el proyecto:
+   git push -u origin main
+
+========================================
+NOTA IMPORTANTE:
+========================================
+
+Cuando ejecutes el paso 7 (git push), GitHub te pedirá credenciales:
+
+- Username: Bagration15
+- Password: NO uses tu contraseña normal
+  En su lugar, usa un Personal Access Token
+
+Para crear un token:
+1. Ve a: https://github.com/settings/tokens
+2. Click en "Generate new token (classic)"
+3. Nombre: "technova-laravel"
+4. Selecciona el scope "repo" (marca toda la casilla)
+5. Click en "Generate token"
+6. COPIA el token (solo se muestra una vez)
+7. Usa ese token como contraseña cuando te lo pida
+
+========================================
+

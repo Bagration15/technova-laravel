@@ -1,0 +1,3 @@
+#!/usr/bin/env php
+<?php
+echo "This is a lightweight placeholder. Run the real artisan after composer install (vendor/bin).\n";
