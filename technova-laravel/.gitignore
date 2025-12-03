@@ -18,3 +18,7 @@ database/database.sqlite-journal
 *.log
 .DS_Store
 Thumbs.db
+*COMANDOS*.txt
+*TOKEN*.txt
+*PASSWORD*.txt
+*SECRET*.txt
